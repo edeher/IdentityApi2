@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IdentityApi.Entities\IdentityApi.Entities.csproj" />
+    <ProjectReference Include="..\IdentityApi.Persistence\IdentityApi.Persistence.csproj" />
+  </ItemGroup>
+
+</Project>
